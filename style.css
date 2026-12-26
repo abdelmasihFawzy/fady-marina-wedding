@@ -92,3 +92,43 @@ footer{text-align:center;color:#a08d73;font-size:11px;padding:8px 0 16px;letter-
 .closing strong{color:#76263f}
 .music-toggle{border-color:#d8b9b5}
 @media(max-width:560px){.couple-photo-section{padding:0 3px;margin-bottom:27px}.photo-frame{padding:7px}.couple-photo{max-height:520px}.photo-caption{font-size:15px}}
+
+/* تكبير الخطوط في دعوة فادي ومارينا */
+
+body {
+  font-size: 19px;
+}
+
+h1 {
+  font-size: clamp(38px, 7vw, 64px);
+}
+
+h2 {
+  font-size: clamp(30px, 5vw, 44px);
+}
+
+h3 {
+  font-size: 28px;
+}
+
+p {
+  font-size: 21px;
+  line-height: 1.9;
+}
+
+button {
+  font-size: 19px;
+  padding: 14px 25px;
+}
+
+/* تحسين القراءة على الموبايل */
+@media (max-width: 600px) {
+  body {
+    font-size: 18px;
+  }
+
+  p {
+    font-size: 19px;
+  }
+}
+
